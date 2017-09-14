@@ -108,30 +108,32 @@ Ações do Ator	Ações do Sistema
 
 1.4.1	Tela principal
 
- 
+ ![](https://scontent-gru2-2.xx.fbcdn.net/v/t1.0-9/21751653_1459954950767217_3055899842113397827_n.jpg?oh=6f2798aaa083d7f3ef921170333862df&oe=5A4A3F80)
 
 
 2	Projeto Orientado a Objetos
 
 2.1	Diagrama de Classes Principal
 
- 
+ ![](https://scontent-gru2-2.xx.fbcdn.net/v/t1.0-9/21728244_1459954967433882_5105311977251574108_n.jpg?oh=734ea5acd73dac9288c98f65cf26ccbc&oe=5A4B59B2)
 
 
 2.2	Diagrama de Classes de interação
 
- 
+ ![](https://scontent-gru2-2.xx.fbcdn.net/v/t1.0-9/21740424_1459954907433888_828989229102068565_n.jpg?oh=cf3279bfde9a55dabd31b2eda4cc25b4&oe=5A58D498)
+
 2.3	Diagrama de Seqüência – Inserir dinheiro
 
- 
+![](https://scontent-gru2-2.xx.fbcdn.net/v/t1.0-9/21752140_1459954910767221_973400349889561806_n.jpg?oh=9647e611cbd7e34064c04197542c62b2&oe=5A4F5000)
 
 2.4	Diagrama de Seqüência – Solicitar bilhete
 
- 
+![](https://scontent-gru2-2.xx.fbcdn.net/v/t1.0-9/21740565_1459954937433885_5245404135119847869_n.jpg?oh=cd15712cf765d575fb2289f2af2bac39&oe=5A46EF8F)
+
 
 2.5	Diagrama de Seqüência – Solicitar troco
 
- 
+ ![](https://scontent-gru2-2.xx.fbcdn.net/v/t1.0-9/21743131_1459954960767216_8582132262061588796_n.jpg?oh=99ed9d18d6aa614e67a3e27c1a21a352&oe=5A512429)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
