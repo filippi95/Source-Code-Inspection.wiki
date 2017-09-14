@@ -16,7 +16,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 
 1.2	Diagrama dos Casos de Uso
 
- 
+![](https://scontent-gru2-2.xx.fbcdn.net/v/t1.0-9/21751924_1459954894100556_4877106907611167068_n.jpg?oh=4dca3cf36063733809462f7fd0c6fc0a&oe=5A598CB8)
 
 
 1.3	Especificação dos Casos de Uso
